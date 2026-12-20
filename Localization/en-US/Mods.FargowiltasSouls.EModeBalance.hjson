@@ -1,0 +1,63 @@
+Nerf: "[c/ff0000:이터니티 모드: ]"
+Buff: "[c/00ff00:이터니티 모드: ]"
+Neutral: "[c/ffff00:이터니티 모드: ]"
+Damage: 공격력이 {0}% 감소한다
+DamagePositive: 공격력이 {0}% 증가한다
+Speed: 속도가 {0}% 감소한다
+SpeedPositive: 속도가 {0}% 증가한다
+Scale: 크기가 {0}% 감소한다
+ScalePositive: 크기가 {0}% 증가한다
+RodofDiscord: 혼돈 상태가 공격력, 방어력, 피해 경감이 40% 감소한다
+ChaosState: 공격력, 방어력, 피해 경감이 40% 감소한다
+RodofHarmony: 뮤턴트를 처치한 후에만 획득할 수 있다
+Split: 분열 빈도가 감소한다
+ChlorophyteBullet: 속도 및 지속 시간이 감소한다
+WaterBolt: 스켈레트론을 처치하기 전까지 사용할 수 없다
+SpaceGun: 세상을 먹는 자 또는 크툴루의 뇌를 처치하기 전까지 사용할 수 없다
+DemonScythe: 세상을 먹는 자 또는 크툴루의 뇌를 처치하기 전까지 피해량과 속도가 40% 감소한다
+HolyDodge: 신성한 회피 발동 시 일시적으로 공격 속도가 감소한다
+FrozenTurtleShell: 얼어붙은 방어막이 공격력을 약간 감소시킨다
+BrainOfConfusion: 회피 확률이 절반으로 감소한다
+ZenithNone: 너프 효과 없음
+ZenithHitRate: "타격률 대폭 감소, 다음 보스들을 처치하여 강화: "
+VampireKnives: 체력이 50% 이상일때 흡혈 능력이 감소한다
+Zapinator: 피해 배율이 중첩되지 않는다
+CoinGun: "{$ItemName.PlatinumCoin}, {$ItemName.GoldCoin}의 피해량이 크게 감소하고, {$ItemName.SilverCoin}의 피해량이 약간 감소하며, {$ItemName.CopperCoin}의 피해량이 증가한다"
+OOASet: 세트 보너스가 다른 직업의 공격을 사용해 공격할 때 최소의 소환 공격력을 증가시킨다
+MiningHelmet: 언데드 광부의 스폰율이 증가한다
+MoonsDrops: 보스와 미니보스가 웨이브 {0}까지 아이템을 드랍하지 않는다
+MoonsWaves: 죽을 때 웨이브 진행도가 감소한다
+WhipSpeed: 근접 속도 보너스에 영향받지 않는다
+WhipStack: 효과 중첩 시 표적 공격력이 감소한다
+DefensePrefix: 접두사 스탯이 조정된다: 하드모드 이전에 방어력이 감소하며, 최대 체력이 5 증가한다
+DefensePrefix_HM: 접두사 스탯이 조정된다: 최대 체력이 5 증가한다
+ViolentPrefix: 접두사 스탯이 조정된다: 근접 공격 속도가 아닌, 공격 속도가 증가한다
+ManaPots: "{$BuffName.ManaSickness} 디버프 동안 사용할 수 없지만, 회복력이 50% 증가한다"
+MinionStack: 3마리 이상 소환시 미니언 공격력 감소 (효과 상한선 12마리)
+SummonMulticlass: 다른 클래스의 무기를 사용하여 공격할 경우 소환 공격력이 감소한다 (OOA 제외)
+ShadowDodge: 이터니티 모드: 회피하면 공격 속도가 감소한다
+IceBarrier: 이터니티 모드: 공격력이 10% 감소한다
+SwordRework: 대검 휘두르는 모션이 변경된다
+SpearRework: 창 휘두르는 모션이 변경된다
+PalladiumPikeRework: 체력 재생이 크게 증가하며 체력 1 회복한다 (재사용 대기시간 0.5초)
+CobaltNaginataRework: 적 타격 시 작은 폭발을 일으킨다
+MythrilHalberdRework: 2초 동안 공격하지 않으면, 다음 공격이 공격 속도에 따라 8배의 피해를 입힌다
+OrichalcumHalberdRework: 지속 피해를 받는 적에게 최대 2배의 피해를 입히며, 지속 피해량에 비례한다
+SuperStarCannon: 최대 7번까지 관통한다
+WarmthPotionNerf: 피해 경감 효과가 절반으로 감소하며 이제 최종 피해량 수치에서 경감된다
+CrossNecklaceNerf: 연속으로 빠르게 피격되면 무적 시간이 증가하지 않는다
+IceBladeFrostburn: 투사체가 서리불 디버프를 유발한다
+JungleRose: "{$NPCName.Snatcher} 타입의 적들이 플랜테라의 열매를 더 자주 드랍한다"
+StarCloak: 하드모드 이전에 별이 33%의 피해를 입힌다
+WeatherPain: 명중률과 관통력이 증가한다
+HoundiusShootius: 화염구 속도가 증가한다
+SniperRifle: 멀리있는 적에게 최대 2배의 피해를 입힌다
+ChlorophyteSaber: 적 타격 전까지 투사체 속도가 증가한다
+JackOLanternLauncher: 투사체 속도가 50% 증가한다
+GolemFist: 주먹을 멀리 뻗을수록 적에게 최대 3배의 피해를 입힌다
+Gladius: 휘두르는 속도에 맞춰 적중률이 증가한다
+FlowerPow: 꽃잎 발사 빈도가 3배로 증가한다
+PiranhaGun: 투사체 피해량이 역동적으로 갱신된다
+ProximityMineLauncher: 투사체 피해량이 역동적으로 갱신된다
+PygmyStaff: 창이 1번만 관통할 수 있다
+MedusaHead: 적중한 적의 수가 적을수록 최대 2.25배의 피해를 입힌다

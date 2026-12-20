@@ -1,0 +1,278 @@
+DisableAllAttackEffects: 모든 추가 공격 효과 비활성화
+DisableAllMinionEffects: 모든 미니언 효과 비활성화
+TimberHeader: "{$Mods.FargowiltasSouls.Items.TimberForce.DisplayName}"
+WoodCompletionEffect: 나무 완료 속도 증가
+BorealEffect: 아한대나무 눈덩이
+MahoganyEffect: 마호가니 갈고리 속도
+EbonwoodEffect: 칠흑나무 시듦
+ShadewoodEffect: 그늘나무 출혈
+PalmwoodEffect: 야자나무 센트리
+PearlwoodStarEffect: 진주나무 별
+PearlwoodManaEffect: 진주나무 마나 수집
+PearlwoodRainbowEffect: 진주나무 무지개 흔적
+TimberEffect: 간결한 {$Mods.FargowiltasSouls.Items.TimberForce.DisplayName}
+EarthHeader: "{$Mods.FargowiltasSouls.Items.EarthForce.DisplayName}"
+AdamantiteEffect: 아다만타이트 속도, 집탄율
+CobaltEffect: 코발트 점프 강화
+AncientCobaltEffect: 고대의 코발트 폭발 점프
+AncientCobaltFallEffect: 고대의 코발트 낙하 속도
+MythrilEffect: 미스릴 무기 속도
+OrichalcumEffect: 오리칼쿰 꽃잎
+PalladiumHealing: 팔라듐 회복
+PalladiumEffect: 팔라듐 구체
+TitaniumEffect: 티타늄 파편
+EarthForceEffect: 간결한 {$Mods.FargowiltasSouls.Items.EarthForce.DisplayName}
+TerraHeader: "{$Mods.FargowiltasSouls.Items.TerraForce.DisplayName}"
+CopperEffect: 구래 번개
+IronPassiveEffect: 철 재련
+IronEffect: 철 자석
+LeadPoisonEffect: 납 중독
+SilverEffect: 은 패리
+TinEffect: 주석 치명타
+TungstenEffect: 텅스텐 크기기
+TungstenShockwaveEffect: 텅스텐 충격파
+ObsidianProcEffect: 흑요석 폭발
+AshWoodFireballs: 재 화염구
+TerraLightningEffect: 간결한 {$Mods.FargowiltasSouls.Items.TerraForce.DisplayName}
+WillHeader: "{$Mods.FargowiltasSouls.Items.WillForce.DisplayName}"
+GladiatorSpears: 검투사 창
+GladiatorBanner: 검투사 지역
+GoldEffect: 금 행운의 동전
+GoldToPiggy: 금 자동 저금통
+HuntressEffect: 여사냥꾼 능력
+RedRidingEffect: 빨간 망토 화살비
+ValhallaDash: 발할라 탈 것 대쉬
+SquireMountJump: 대지주 탈 것 점프
+SquireMountSpeed: 대지주 탈 것 속도
+WillEffect: 간결한 {$Mods.FargowiltasSouls.Items.WillForce.DisplayName}
+LifeHeader: "{$Mods.FargowiltasSouls.Items.LifeForce.DisplayName}"
+BeeEffect: 벌 꽃
+BeetleEffect: 딱정벌레
+CactusEffect: 선인장 가시
+PumpkinEffect: 호박 성장
+SpiderEffect: 거미 치명타
+TurtleEffect: 거북이 껍질 버프
+LifeForceEffect: 간결한 {$Mods.FargowiltasSouls.Items.LifeForce.DisplayName}
+NatureHeader: "{$Mods.FargowiltasSouls.Items.NatureForce.DisplayName}"
+ChloroMinion: 녹조류 잎사귀 수정
+CrimsonEffect: 크림슨 회복
+RainUmbrellaEffect: 우산 방패
+RainInnerTubeEffect: "{$ItemName.FloatingTube}"
+RainFeatherfallEffect: 우산 {$BuffName.Featherfall}
+SnowEffect: 얼리는 눈덩이
+JungleJump: 정글 점프와 포자
+JungleDashEffect: 정글 대쉬
+MoltenEffect: 몰튼 지옥불
+ShroomiteHealEffect: 쉬루마이트 소모 버프
+ShroomiteMushroomPriority: 버섯 최우선 사용
+ShroomiteShroomEffect: 쉬루마이트 버섯 구름
+NatureEffect: 간결한 {$Mods.FargowiltasSouls.Items.NatureForce.DisplayName}
+ShadowHeader: "{$Mods.FargowiltasSouls.Items.ShadowForce.DisplayName}"
+DarkArtistMinion: 화염폭발 미니언
+ApprenticeSupport: 견습생 효과
+NecroEffect: 네크로 무덤
+ShadowBalls: 그림자 구체
+AncientShadowDarkness: 고대의 그림자 어둠
+MonkDashEffect: 수도승 대쉬
+ShinobiDashEffect: 시노비 수도승 대쉬 업그레이드
+ShinobiThroughWalls: 시노비 벽 통과
+SpookyEffect: 으스스한 낫
+NinjaEffect: 닌자 속도
+CrystalAssassinDash: 수정 암살자 대쉬
+CrystalDiagonalDash: 대각선 대쉬
+ShadowForceDashEffect: 그림자 대쉬
+ShadowForceEffect: 간결한 {$Mods.FargowiltasSouls.Items.ShadowForce.DisplayName}
+SpiritHeader: "{$Mods.FargowiltasSouls.Items.SpiritForce.DisplayName}"
+FossilBones: 피격 시 화석 뼈 소환
+HallowEffect: 신성한 치유 포션
+AncientHallowMinion: 고대의 신성한 칼날
+SpectreOnHitEffect: 피격 시 영혼
+ForbiddenEffect: 금지된 폭풍
+TikiEffect: 티키 미니언
+SpiritTornadoEffect: 간결한 {$Mods.FargowiltasSouls.Items.SpiritForce.DisplayName}
+CosmoHeader: "{$Mods.FargowiltasSouls.Items.CosmoForce.DisplayName}"
+MeteorMomentumEffect: 운석 속도
+MeteorEffect: 운석 타격
+MeteorTrailEffect: 운석 불꽃 흔적
+NebulaEffect: 성운 광휘
+SolarEffect: 태양 방패&대쉬
+SolarFlareEffect: 태양 플레어
+StardustMinionEffect: 소성단 수호자
+VortexEffect: 소용돌이 레이저
+CosmosMoonEffect: 우주의 달
+CosmoForceEffect: 간결한 {$Mods.FargowiltasSouls.Items.CosmoForce.DisplayName}
+DeviEnergyHeader: 이터니티 모드 장신구
+DeerSinewEffect: 사슴 힘줄 대쉬
+ZephyrJump: 방귀 점프
+MasoAeolusFlower: "{$ItemName.FlowerBoots}"
+MasoAeolusFrog: 개구리 점프
+SinisterIconEffect: 불길한 성상 스폰율
+SinisterIconDropsEffect: 불길한 성상 드랍
+MasoGraze: 그레이즈
+MasoGrazeRing: 그레이즈 범위 표시
+DevianttHearts: 타격 시 유도성 하트 발사
+AbomWandCrit: 유령 어보미네이션 지원
+SupremeFairyHeader: "{$Mods.FargowiltasSouls.Items.SupremeDeathbringerFairy.DisplayName}"
+SlimyShieldEffect: 끈적끈적한 구체
+PlatformFallthroughEffect: 낙하 시 플랫폼 통과
+SlimeFallEffect: 낙하 속도 증가
+AgitatingLensEffect: 달리는 동안 낫 생성
+AgitatingLensInstall: 광전사 설치
+SkeleMinionEffect: 스켈레트론의 팔 미니언
+NecroBrewSpin: 스켈레트론 스핀 대쉬
+BionomicHeader: "{$Mods.FargowiltasSouls.Items.BionomicCluster.DisplayName}"
+TimsConcoctionEffect: 팀의 조제약
+MasoCarrotEffect: 당근 줌
+RainbowSlimeMinion: 무지개 슬라임 미니언
+RainbowHealEffect: 치유 포션 자동 사용
+NymphPerfumeEffect: 공격 시 하트 생성
+SqueakEffect: 피격 시 꽥꽥이 장난감 발동
+WretchedPouchEffect: 끔찍한 그림자불꽃
+WyvernBalls: 비행 빛의 구슬
+TribalCharmClickBonus: 부족의 부적 클릭 보너스
+StabilizedGravity: 중력 안정화
+DubiousHeader: "{$Mods.FargowiltasSouls.Items.DubiousCircuitry.DisplayName}"
+FusedLensInstall: 트윈즈 설치
+GroundStickDR: 피격 시 슈퍼차지
+ProbeMinionEffect: 프로브 미니언
+PureHeartHeader: "{$Mods.FargowiltasSouls.Items.PureHeart.DisplayName}"
+DarkenedHeartEaters: 작은 이터
+GuttedHeartMinions: 크리퍼 방패
+GelicWingSpikes: 점액 가시
+GelicWingJump: 점액 점프
+LumpofFleshHeader: "{$Mods.FargowiltasSouls.Items.LumpOfFlesh.DisplayName}"
+PungentEyeballCursor: 신랄한 눈알 커서
+PungentMinion: 살 덩어리 미니언
+DeerclawpsDive: 사슴발톱 낙하
+DeerclawpsEffect: 사슴발톱 가시 대쉬 흔적
+DreadShellEffect: 드레드 껍질 패리
+ChaliceHeader: "{$Mods.FargowiltasSouls.Items.ChaliceoftheMoon.DisplayName}"
+PlantMinionEffect: 플랜테라 미니언
+LihzahrdGroundPound: 리자드 빠른낙하
+LihzahrdBoulders: 내려 찍기 불꽃 폭발
+CelestialRuneAttacks: 천상의 룬 지원
+// CelestialRuneOnhit: 피격 시 고대의 환영
+MinionsDeactivatedEffect: 피해를 주는 미니언 효과 비활성화
+HeartHeader: "{$Mods.FargowiltasSouls.Items.HeartoftheMasochist.DisplayName}"
+PrecisionSealHurtbox: 피격박스 크기 감소
+PumpkingsCapeEffect: 펌킹의 망토 패리
+IceQueenGraze: 그레이즈
+UfoMinionEffect: 우주선 미니언
+ChalicePotionEffect: 무료 포션 버프
+MasoTrueEyeMinion: 진정한 눈 미니언
+MutantArmorHeader: 영원의 갑옷
+MasoAbom: 어보미네이션 미니언
+MasoRing: 환영의 고리 미니언
+UniverseHeader: "{$Mods.FargowiltasSouls.Items.UniverseSoul.DisplayName}"
+MeleeSpeedEffect: 근접 공격 속도
+SniperScopeEffect: "{$ItemName.SniperScope}"
+UniverseSpeedEffect: 전우주의 공격 속도
+WorldShaperHeader: "{$Mods.FargowiltasSouls.Items.WorldShaperSoul.DisplayName}"
+MiningHunt: 광부 사냥꾼 버프
+MiningDanger: 광부 위험 감지 버프
+MiningSpelunk: 광부 동굴 탐험가 버프
+MiningShine: 광부 발광 버프
+BuilderEffect: 건축가 모드
+ColossusHeader: "{$Mods.FargowiltasSouls.Items.ColossusSoul.DisplayName}"
+DefenseStarEffect: 피격 시 별을 떨어트림
+DefenseBrainEffect: "{$ItemName.BrainOfConfusion}"
+DefenseBeeEffect: 피격 시 벌 방출
+FleshKnuckleEffect: "{$ItemName.FleshKnuckles} 어그로"
+PaladinShieldEffect: "{$ItemName.PaladinsShield}"
+FrozenTurtleEffect: "{$ItemName.FrozenTurtleShell}"
+ShimmerImmunityEffect: 쉬머 면역
+FlightMasteryHeader: "{$Mods.FargowiltasSouls.Items.FlightMasterySoul.DisplayName}"
+FlightMasteryInsignia: "{$ItemName.EmpressFlightBooster} 가속"
+FlightMasteryGravity: 강해진 중력
+JumpsDisabled: 모든 점프 비활성화
+SupersonicHeader: "{$Mods.FargowiltasSouls.Items.SupersonicSoul.DisplayName}"
+RunSpeed: 더 빠른 기본 이동 속도
+NoMomentum: 추진력 없음
+SupersonicTabi: "{$ItemName.Tabi} 대쉬"
+SupersonicClimbing: "{$ItemName.TigerClimbingGear}"
+SupersonicJumps: 초음속 점프
+SupersonicRocketBoots: 초음속 로켓 부츠
+SupersonicCarpet: 초음속 양탄자
+CthulhuShield: "{$ItemName.EoCShield}"
+BlackBelt: "{$ItemName.BlackBelt}"
+SupersonicPanic: 피격 시 광란
+TrawlerHeader: "{$Mods.FargowiltasSouls.Items.TrawlerSoul.DisplayName}"
+TrawlerSporeSac: "{$ItemName.SporeSac}"
+TrawlerJump: 트롤선 점프
+TrawlerGel: "{$ItemName.VolatileGelatin}"
+EternityHeader: "{$Mods.FargowiltasSouls.Items.EternitySoul.DisplayName}"
+EternityTin: 이터니티 치명타 효과 스택
+PetHeader: 펫
+// the pets are no longer existing in game
+PetDinoConfig: 공룡 펫
+PetEaterConfig: 이터 펫
+PetFaceMonsterConfig: 얼굴 괴물 펫
+PetGrinchConfig: 그린치 펫
+PetHornetConfig: 말벌 펫
+PetImpConfig: 임프 펫
+PetPenguinConfig: 펭귄 펫
+PetPandaConfig: 펫 레서판다
+PetDGConfig: "{$NPCName.DungeonGuardian} 펫"
+PetSnowmanConfig: 눈사람 펫
+PetShroomConfig: "{$NPCName.Truffle} 펫"
+PetWerewolfConfig: 펫 {$NPCName.Werewolf}
+PetBernieConfig: 펫 버니
+PetBlackCatConfig: 검은 고양이 펫
+PetChesterConfig: 체스터 펫
+PetCompanionCubeConfig: 동행 큐브 펫
+PetCursedSaplingConfig: "{$ItemName.CursedSapling} 펫"
+PetKittenConfig: 고양이 펫
+PetEsteeConfig: "{$BuffName.UpbeatStar} 펫"
+PetEyeSpringConfig: "{$ItemName.EyeSpring} 펫"
+PetFoxConfig: "{$BuffName.FennecFox} 펫"
+PetButterflyConfig: 나비 펫
+PetGlommerConfig: "{$BuffName.GlommerPet} 펫"
+PetDragonConfig: 용 펫
+PetHarpyConfig: 하피 펫
+PetLizardConfig: 도마뱀 펫
+PetMinitaurConfig: 작은 미노타우로스 펫
+PetParrotConfig: 앵무새 펫
+PetPigmanConfig: 피그맨 펫
+PetPlanteroConfig: "{$BuffName.Plantero} 펫"
+PetGatoConfig: 가토 펫
+PetPupConfig: 강아지 펫
+PetSeedConfig: "{$ItemName.Seedling} 펫"
+PetSpiderConfig: 거미 펫
+PetMimicConfig: 미믹 펫
+PetSharkConfig: 상어 펫
+PetSquashConfig: "{$BuffName.Squashling} 펫"
+PetGliderConfig: "{$BuffName.SugarGlider} 펫"
+PetTikiConfig: 티키 펫
+PetTurtleConfig: 거북이 펫
+PetVoltConfig: "{$BuffName.VoltBunny} 펫"
+PetZephyrConfig: "{$BuffName.ZephyrFish} 펫"
+PetHeartConfig: "{$BuffName.CrimsonHeart} 펫"
+PetNaviConfig: 요정 펫
+PetFlickerConfig: "{$BuffName.PetDD2Ghost} 펫"
+PetLanternConfig: "{$BuffName.MagicLantern} 펫"
+PetOrbConfig: "{$BuffName.ShadowOrb} 펫"
+PetSuspEyeConfig: Suspicious Eye 펫
+PetWispConfig: "{$BuffName.Wisp} 펫"
+PetKSConfig: "{$NPCName.KingSlime} 펫"
+PetEoCConfig: 크툴루의 눈 펫
+PetEoWConfig: 세상을 먹는 자 펫
+PetBoCConfig: 크툴루의 눈 펫
+PetDeerConfig: 외눈사슴 펫
+PetQBConfig: 여왕벌 펫
+PetSkeleConfig: 스켈레트론 펫
+PetQSConfig: "{$NPCName.QueenSlimeBoss} 펫"
+PetDestroyerConfig: 파괴자 펫
+PetTwinsConfig: 트윈즈 펫
+PetSkelePrimeConfig: 스켈레트론 프라임 펫
+PetOgreConfig: "{$NPCName.DD2OgreT2} 펫"
+PetPlanteraConfig: 플랜테라 펫
+PetPumpkingConfig: 펌킹 펫
+PetEverscreamConfig: 에버스크림 펫
+PetIceQueenConfig: 얼음 여왕 펫
+PetDukeConfig: "{$NPCName.DukeFishron} 펫"
+PetGolemConfig: 골렘 펫
+PetEoLConfig: 빛의 여제 펫
+PetBetsyConfig: 벳시 펫
+PetMartianConfig: 화성인 펫
+PetLCConfig: "{$BuffName.LunaticCultistPet} 펫"
+PetMLConfig: "{$BuffName.MoonLordPet} 펫"

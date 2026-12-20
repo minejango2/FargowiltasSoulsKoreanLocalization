@@ -1,0 +1,4 @@
+AccessorySlot: {
+	EModeSlotFunctional: 인챈트, 정수, 포스, 영혼
+	EModeSlotVanity: "{$LegacyInterface.11} 인챈트, 정수, 포스, 영혼"
+}

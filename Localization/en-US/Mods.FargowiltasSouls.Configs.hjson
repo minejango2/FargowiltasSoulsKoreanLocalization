@@ -1,0 +1,226 @@
+ClientConfig: {
+	DisplayName: 클라이언트 설정
+
+	Headers: {
+		Maso: 이터니티 모드
+		Patreon: "[i:FargowiltasSouls/RoombaPet] [c/ffffff:후원자 아이템]"
+	}
+
+	HideTogglerWhenInventoryIsClosed: {
+		Label: 인벤토리가 열려 있을 때만 효과 설정 표시
+		Tooltip: 활성화하면, 인벤토리를 닫을 때 효과 설정을 자동으로 닫는다.
+	}
+
+	ItemDisabledTooltip: {
+		Label: 비활성화된 효과 툴팁
+		Tooltip: 활성화하면, 효과 설정에서 비활성화된 효과가 있는 아이템에 이를 알려주는 툴팁이 추가된다.
+	}
+
+	ToggleSearchReset: {
+		Label: 장신구 효과 메뉴 닫을 시 검색창 초기화
+		Tooltip: ""
+	}
+
+	RainbowHealThreshold: {
+		Label: "[i:FargowiltasSouls/ConcentratedRainbowMatter] 자동 치유 한계값 (%)"
+		Tooltip: ""
+	}
+
+	PrecisionSealIsHold: {
+		Label: "[i:FargowiltasSouls/PrecisionSeal] {$Mods.FargowiltasSouls.Items.PrecisionSeal.DisplayName} 키 홀딩 모드"
+		Tooltip: 비활성화하면, 정밀 모드를 키로 활성화/비활성화할 수 있다.
+	}
+
+	OncomingMutantX: {
+		Label: 이터니티 모드 인벤토리 아이콘 X 위치
+		Tooltip: ""
+	}
+
+	OncomingMutantY: {
+		Label: 이터니티 모드 인벤토리 아이콘 Y 위치
+		Tooltip: ""
+	}
+
+	CooldownBars: {
+		Label: 쿨다운 막대
+		Tooltip: ""
+	}
+
+	CooldownBarsX: {
+		Label: 쿨다운 막대 X
+		Tooltip: ""
+	}
+
+	CooldownBarsY: {
+		Label: 쿨다운 막대 Y
+		Tooltip: ""
+	}
+
+	SkillMenuX: {
+		Label: 스킬 메뉴 X
+		Tooltip: 화면 오른쪽에서 측정된다.
+	}
+
+	SkillMenuY: {
+		Label: 스킬 메뉴 Y
+		Tooltip: ""
+	}
+
+	PhotosensitivityMode: {
+		Label: 감광성 모드
+		Tooltip: ""
+	}
+
+	WikiNotification: {
+		Label: Wiki Notification
+		Tooltip: When enabled, a chat notification for the wiki is sent on entering the world
+	}
+
+	MusicModNotification: {
+		Label: Music Mod Notification
+		Tooltip: When enabled, a chat notification for the music mod is sent on entering the world
+	}
+}
+
+SoulConfig: {
+	DisplayName: 소울 설정
+
+	Headers: {
+		Maso: 이터니티 모드
+		Patreon: "[i:FargowiltasSouls/RoombaPet] [c/ffffff:후원자 아이템]"
+	}
+
+	DeviChatter: {
+		Label: 꼬마 데비언트 대화
+		Tooltip: ""
+	}
+
+	ToggleSearchReset: {
+		Label: 장신구 효과 메뉴 닫을 시 검색창 초기화
+		Tooltip: ""
+	}
+
+	ForcedFilters: {
+		Label: 파도 품질 켜기 (바닐라 설정 덮어씌움)
+		Tooltip: 특정 비주얼 효과가 작동하는 데 필요하다
+	}
+
+	BossRecolors: {
+		Label: 보스 다른 스프라이트 사용
+		Tooltip: ""
+	}
+
+	WeaponReworks: {
+		Label: 무기 리워크
+		Tooltip: 이터니티 모드에서 대검, 창 등 특정 무기를 리워크한다
+	}
+
+	PatreonRoomba: {
+		Label: "[i:FargowiltasSouls/RoombaPet] [c/ffffff:{$Mods.FargowiltasSouls.Items.RoombaPet.DisplayName}]"
+		Tooltip: ""
+	}
+
+	PatreonOrb: {
+		Label: "[i:FargowiltasSouls/ComputationOrb] [c/ffffff:{$Mods.FargowiltasSouls.Items.ComputationOrb.DisplayName}]"
+		Tooltip: ""
+	}
+
+	PatreonFishingRod: {
+		Label: "[i:FargowiltasSouls/MissDrakovisFishingPole] [c/ffffff:{$Mods.FargowiltasSouls.Items.MissDrakovisFishingPole.DisplayName}]"
+		Tooltip: ""
+	}
+
+	PatreonDoor: {
+		Label: "[i:FargowiltasSouls/SquidwardDoor] [c/ffffff:{$Mods.FargowiltasSouls.Items.SquidwardDoor.DisplayName}]"
+		Tooltip: ""
+	}
+
+	PatreonWolf: {
+		Label: "[i:FargowiltasSouls/ParadoxWolfSoul] [c/ffffff:{$Mods.FargowiltasSouls.Items.ParadoxWolfSoul.DisplayName}]"
+		Tooltip: ""
+	}
+
+	PatreonDove: {
+		Label: "[i:FargowiltasSouls/FigBranch] [c/ffffff:{$Mods.FargowiltasSouls.Items.FigBranch.DisplayName}]"
+		Tooltip: ""
+	}
+
+	PatreonKingSlime: {
+		Label: "[i:FargowiltasSouls/MedallionoftheFallenKing] [c/ffffff:{$Mods.FargowiltasSouls.Items.MedallionoftheFallenKing.DisplayName}]"
+		Tooltip: ""
+	}
+
+	PatreonFishron: {
+		Label: "[i:FargowiltasSouls/StaffOfUnleashedOcean] [c/ffffff:{$Mods.FargowiltasSouls.Items.StaffOfUnleashedOcean.DisplayName}]"
+		Tooltip: ""
+	}
+
+	PatreonPlant: {
+		Label: "[i:FargowiltasSouls/PiranhaPlantVoodooDoll] [c/ffffff:{$Mods.FargowiltasSouls.Items.PiranhaPlantVoodooDoll.DisplayName}]"
+		Tooltip: ""
+	}
+
+	PatreonDevious: {
+		Label: "[i:FargowiltasSouls/DeviousAestheticus] [c/ffffff:{$Mods.FargowiltasSouls.Items.DeviousAestheticus.DisplayName}]"
+		Tooltip: ""
+	}
+
+	PatreonVortex: {
+		Label: "[i:FargowiltasSouls/VortexMagnetRitual] [c/ffffff:{$Mods.FargowiltasSouls.Items.VortexMagnetRitual.DisplayName}]"
+		Tooltip: ""
+	}
+
+	PatreonPrime: {
+		Label: "[i:FargowiltasSouls/PrimeStaff] [c/ffffff:{$Mods.FargowiltasSouls.Items.PrimeStaff.DisplayName}]"
+		Tooltip: ""
+	}
+
+	PatreonCrimetroid: {
+		Label: "[i:FargowiltasSouls/CrimetroidEgg] [c/ffffff:{$Mods.FargowiltasSouls.Items.CrimetroidEgg.DisplayName}]"
+		Tooltip: ""
+	}
+
+	PatreonNanoCore: {
+		Label: "[i:FargowiltasSouls/NanoCore] [c/ffffff:{$Mods.FargowiltasSouls.Items.NanoCore.DisplayName}]"
+		Tooltip: ""
+	}
+
+	PatreonROB: {
+		Label: "[i:FargowiltasSouls/ROBGyro] [c/ffffff:{$Mods.FargowiltasSouls.Items.ROBGyro.DisplayName}]"
+		Tooltip: ""
+	}
+
+	PerformanceMode: {
+		Label: 성능 모드
+		Tooltip: 가장 성능을 잡아먹는 비주얼을 비활성화한다. 현재 뮤턴트의 눈 공격 흔적을 비활성화한다.
+	}
+
+	PatreonTouhou: {
+		Label: "[i:FargowiltasSouls/TouhouStaff] [c/ffffff:{$Mods.FargowiltasSouls.Items.TouhouStaff.DisplayName}]"
+		Tooltip: ""
+	}
+
+	MultiplayerRespawnPrevention: {
+		Label: 멀티플레이 리스폰 방지
+		Tooltip: 멀티플레이에서 보스전 중 여러 번 리스폰되는 것을 방지할 모드를 선택한다.
+	}
+}
+
+RespawnPreventionSetting: {
+	Tooltip: ""
+
+	Eternity: {
+		Label: 이터니티 모드
+		Tooltip: ""
+	}
+
+	Masochist: {
+		Label: 마조히스트 모드
+		Tooltip: ""
+	}
+
+	Disabled: {
+		Label: 비활성화
+		Tooltip: ""
+	}
+}

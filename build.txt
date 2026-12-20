@@ -1,0 +1,7 @@
+displayName = Fargo's Souls Mod KR
+author = mine_jango
+version = 1.7.3.900
+modReferences = FargowiltasSouls
+translationMod = true
+side = Client
+sortAfter = FargowiltasSouls

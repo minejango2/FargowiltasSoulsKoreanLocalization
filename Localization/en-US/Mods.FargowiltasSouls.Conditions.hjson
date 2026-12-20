@@ -1,0 +1,16 @@
+// Conditions (used in recipes, NPC shop, etc)
+RoombaPetSold: 설정에서 {$Mods.FargowiltasSouls.Items.RoombaPet.DisplayName}가 활성화되어있을 때
+// ItemDropRuleConditions (used in NPC loot, etc)
+DownedEvilBoss: 세상을 먹는 자 또는 크툴루의 뇌 처치 이후
+EMode: "[i:FargowiltasSouls/Masochist] 이터니티 모드 드랍율"
+EModeEarlyBirdHM: "[i:FargowiltasSouls/Masochist] 하드모드 이터니티 모드 드랍율"
+EModeEarlyBirdPHM: "[i:FargowiltasSouls/Masochist] 하드모드 이전 이터니티 모드 드랍율"
+EModeNotMaster: 마스터/이터니티 모드 드랍율
+NotEMode: "[i:FargowiltasSouls/Masochist] 이터니티 모드가 아닌 드랍율"
+TimsConcoction: "[i:FargowiltasSouls/TimsConcoction] {$Mods.FargowiltasSouls.Items.TimsConcoction.DisplayName} 드랍율"
+Patreon: "[i:FargowiltasSouls/RoombaPet] 후원자 드랍"
+PatreonEMode: "[i:FargowiltasSouls/RoombaPet] 이터니티 모드에서 후원자 드랍"
+PatreonPlant: "[i:FargowiltasSouls/RoombaPet] 블러드문일 때 정글에서 후원자 드랍"
+FirstKill: 이터니티 모드에서 처음으로 처치할 때 드랍
+DownedCursedCoffin: 저주받은 관 처치 이후
+PostEvilEternity: 이터니티 모드: 세상을 먹는 자 또는 크툴루의 뇌 처치 이후

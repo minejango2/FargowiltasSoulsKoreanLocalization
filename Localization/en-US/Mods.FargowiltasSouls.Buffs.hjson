@@ -1,0 +1,824 @@
+TrojanSquirrelMountBuff: {
+	DisplayName: 트로이 다람쥐
+	Description: 다람쥐 메카를 타고 있다
+}
+
+AccursedSarcophagusBuff: {
+	DisplayName: 저주받은 석관
+	Description: 손을 떼지 못하게 한다
+}
+
+BabyAbomBuff: {
+	DisplayName: 작은 어보미네이션
+	Description: 낫에 킥플립
+}
+
+BabySilhouetteBuff: {
+	DisplayName: 작은 실루엣
+	Description: 이미 다 자랄 때까지 빛을 볼 수 없다
+}
+
+BiteSizeBaronBuff: {
+	DisplayName: 바이트 크기의 남작
+	Description: EX 형태는 포함되어 있지 않음
+}
+
+ChibiDeviBuff: {
+	DisplayName: 작은 데비언트
+	Description: 그녀가 '당신'에게 관심을 보이고 있다
+}
+
+MutantSpawnBuff: {
+	DisplayName: 뮤턴트 스폰
+	Description: 뮤턴트 스폰
+}
+
+SeekerOfTreasuresBuff: {
+	DisplayName: 보물을 찾는 자
+	Description: 성장하는 데 몇 천 년이 걸린다
+}
+
+NibbleBuff: {
+	DisplayName: 니블
+	Description: 딱 한입만 (제발)
+}
+
+MonkBuff: {
+	DisplayName: 명상
+	Description: 수도승 대쉬 준비 완료
+}
+
+ObsidianLavaWetBuff: {
+	DisplayName: 용암에 젖음
+	Description: 용암에 흠뻑 젖었다
+}
+
+TitaniumDRBuff: {
+	DisplayName: 티타늄 보호막
+	Description: 추가 피해 경감을 얻으며 대부분의 디버프를 받지 않는다
+}
+
+KingSlimeMinionBuff: {
+	DisplayName: 작은 {$NPCName.KingSlime}
+	Description: 작은 {$NPCName.KingSlime}이 당신을 보호할 것이다
+}
+
+DukeFishronBuff: {
+	DisplayName: "{$NPCName.DukeFishron}"
+	Description: "{$NPCName.DukeFishron}이 당신을 위해 싸울 것이다"
+}
+
+RoombaPetBuff: {
+	DisplayName: 룸바
+	Description: 이 룸바는 당신을 따라다닌다
+}
+
+DoveBuff: {
+	DisplayName: 비둘기
+	Description: 비둘기가 당신을 따라다닌다
+}
+
+ChibiiRemiiBuff: {
+	DisplayName: 작은 레미
+	Description: 악마 '레밀리아 스트레치'
+}
+
+PrimeMinionBuff: {
+	DisplayName: 작은 프라임
+	Description: 스켈레트론 프라임이 당신을 위해 싸울 것이다
+}
+
+FishMinionBuff: {
+	DisplayName: 물고기
+	Description: 물고기가 당신을 위해 싸울 것이다
+}
+
+CrimetroidBuff: {
+	DisplayName: 아기 크리미트로이드
+	Description: 아기가 당신을 따라다닌다
+}
+
+BerserkerInstallBuff: {
+	DisplayName: 광전사 설치
+	Description: "'잡아라! 광전사여!'"
+}
+
+BerserkerInstallCDBuff: {
+	DisplayName: 광전사 쿨타임
+	Description: 아직 광전사로 변할 수 없다
+}
+
+BetsyDashBuff: {
+	DisplayName: 대쉬
+	Description: 빠르게 움직이고 있다!
+}
+
+AbomFangBuff: {
+	DisplayName: 끔찍한 송곳니
+	Description: 이터니티 모드의 힘이 당신을 요구한다
+}
+
+AbomPresenceBuff: {
+	DisplayName: 끔찍한 존재
+	Description: 방어력, 피해 경감 및 체력 재생 감소; {$Enemies.MoonLord}의 촉수 효과
+}
+
+BaronsBurdenBuff: {
+	DisplayName: 남작의 짐
+	Description:
+		'''
+		물밖에서 중력 크게 증가
+		물속에서 호흡 가능하지만 공기 중에서 호흡 불가능
+		물속에서 기동성 증가
+		'''
+}
+
+DeviPresenceBuff: {
+	DisplayName: 이상한 존재
+	Description: 친화적인 NPC가 받는 피해 대폭 증가
+}
+
+GrabbedBuff: {
+	DisplayName: 붙잡힘
+	Description: 방향키를 연타해 탈출!
+}
+
+MutantFangBuff: {
+	DisplayName: 뮤턴트의 송곳니
+	Description: 이터니티 모드의 힘이 당신을 요구한다
+}
+
+MutantPresenceBuff: {
+	DisplayName: 뮤턴트의 존재
+	Description: 방어력, 피해 경감, 치유량 감소; 그레이즈 범위 감소; 일부 장신구 효과 비활성화
+}
+
+HellFireBuff: {
+	DisplayName: 지옥불
+	Description: Mods.FargowiltasSouls.BuffDescription.HellFireBuff
+}
+
+MagicalCleanseCDBuff: {
+	DisplayName: 마법의 정화 쿨타입
+	Description: 아직 디버프를 정화할 수 없다
+}
+
+AbomCooldownBuff: {
+	DisplayName: 끔찍한 쿨타임
+	Description: 아직 다른 공격을 견딜 수 없다
+}
+
+AbomRebirthBuff: {
+	DisplayName: 끔찍한 부활
+	Description: 맞지 않으면 죽을 수 없다
+}
+
+AnticoagulationBuff: {
+	DisplayName: 항응고
+	Description: 체력이 감소하고, 피격 시 피를 흘리고, 적들이 흘린 피를 먹으며 강력해진다
+}
+
+AntisocialBuff: {
+	DisplayName: 반사회적
+	Description: 친구 수와 채찍 공격력이 감소한다
+}
+
+AtrophiedBuff: {
+	DisplayName: 시듦
+	Description: 근육이 악화되고 있다
+}
+
+BerserkedBuff: {
+	DisplayName: 광분함
+	Description: 공격력 증가, 방어력 감소, 자기 자신을 제어할 수 없음
+}
+
+BloodDrinkerBuff: {
+	DisplayName: 블러드 드링커
+	Description: 공격력 30% 증가
+}
+
+BloodthirstyBuff: {
+	DisplayName: 피에 굶주림
+	Description: 적 스폰율 대폭 증가
+}
+
+BrainOfConfusionBuff: {
+	DisplayName: 대뇌 붕괴
+	Description: 최종 공격력이 30% 감소한다
+}
+
+ClippedWingsBuff: {
+	DisplayName: 잘린 날개
+	Description: 날개와 로켓 부츠를 사용할 수 없다
+}
+
+CrippledBuff: {
+	DisplayName: 절름발이
+	Description: 달릴 수 없다
+}
+
+CurseoftheMoonBuff: {
+	DisplayName: 달의 저주
+	Description: 달의 분노가 당신을 삼킨다
+}
+
+DefenselessBuff: {
+	DisplayName: 무방비
+	Description: 보호 수단이 완전히 망가졌다
+}
+
+FlamesoftheUniverseBuff: {
+	DisplayName: 우주의 불꽃
+	Description: 하늘은 당신을 심판했다
+}
+
+FlippedBuff: {
+	DisplayName: 뒤집힘
+	Description: 중력이 뒤바뀌었다
+}
+
+HallowIlluminatedBuff: {
+	DisplayName: 발광화
+	Description:
+		'''
+		밝기와 스폰율이 증가한다
+		밝은 영역에서 받는 피해와 주는 피해가 증가한다
+		'''
+}
+
+FusedBuff: {
+	DisplayName: 점화됨
+	Description:
+		'''
+		당신은 폭발하려고 한다
+		가만히 서 있으면 점화가 해제된다
+		'''
+}
+
+GodEaterBuff: {
+	DisplayName: 신을 먹는 자
+	Description: 당신의 영혼이 신의 분노에 저주받았다
+}
+
+GuiltyBuff: {
+	DisplayName: 죄책감
+	Description: 무고한 생물들을 죽인 죄책감에 무기들이 둔화 됨
+}
+
+HexedBuff: {
+	DisplayName: 주술에 걸림
+	Description: 공격이 적을 회복시킨다
+}
+
+HolyPriceBuff: {
+	DisplayName: 신성한 가치
+	Description: 공격 속도가 30% 감소한다
+}
+
+HypothermiaBuff: {
+	DisplayName: 저체온증
+	Description: 자신의 투사체 속도가 감소하고 차가운 공격의 피해량이 증가한다
+}
+
+InfestedBuff: {
+	DisplayName: 감염됨
+	Description: 더 나빠질 뿐이다
+}
+
+IvyVenomBuff: {
+	DisplayName: 덩굴 맹독
+	Description: 체력이 감소하고, 20초를 초과하면 신경독 디버프에 걸린다
+	Transform: 덩굴 맹독이 신경독으로 변질되었습니다!!
+}
+
+JammedBuff: {
+	DisplayName: 고장남
+	Description: 원거리 무기들에 결함이 생겼다
+}
+
+LethargicBuff: {
+	DisplayName: 무기력함
+	Description: 무기가 느려진 느낌이다
+}
+
+LightningRodBuff: {
+	DisplayName: 피뢰침
+	Description: 벼락들을 끌어당긴다
+}
+
+LihzahrdBlessingBuff: {
+	DisplayName: 리자드의 축복
+	Description: 정글 사원에서 전선이 활성화되고 스폰율이 감소한다
+	Message: 제단의 빛이 당신을 비추고 있습니다!
+}
+
+LihzahrdCurseBuff: {
+	DisplayName: 리자드의 저주
+	Description: 정글 사원에서 전선이 비활성화된다
+}
+
+LivingWastelandBuff: {
+	DisplayName: 살아있는 황무지
+	Description: 주위의 모든 것들이 부패한다
+}
+
+LoosePocketsBuff: {
+	DisplayName: 풀린 주머니
+	Description: 아이템을 강탈당할 수 있다
+}
+
+LovestruckBuff: {
+	DisplayName: 상사병
+	Description: 사랑에 빠졌구나!
+}
+
+LowGroundBuff: {
+	DisplayName: 저지대
+	Description: 갈고리를 사용할 수 없으며, 플랫폼, 액체에 서있을 수 없다
+}
+
+LowGroundEridanusBuff: {
+	DisplayName: 저지대
+	Description: 플랫폼에 서있을 수 없다
+}
+
+MarkedforDeathBuff: {
+	DisplayName: 죽음의 표식
+	Description: 그냥 맞지 마라
+}
+
+MidasBuff: {
+	DisplayName: 미다스
+	Description: 피격 시 돈을 떨어트림
+}
+
+MutantNibbleBuff: {
+	DisplayName: 뮤턴트의 한 입
+	Description: 체력을 회복할 수 없다
+}
+
+NanoInjectionBuff: {
+	DisplayName: 나노 주입
+	Description: 체력 재생 속도, 스탯이 감소한다
+}
+
+NeurotoxinBuff: {
+	DisplayName: 신경독
+	Description: 몸에 힘이 빠진다
+}
+
+NullificationCurseBuff: {
+	DisplayName: 무효화의 저주
+	Description: "{$Enemies.MoonLord}의 피해 저항 유형이 바뀌고 있다!"
+}
+
+OceanicMaulBuff: {
+	DisplayName: 대양의 분쇄
+	Description: 방어 능력치와 최대 체력이 감소한다
+	LifeUp: 최대 체력 5 증가
+	LifeDown: 최대 체력 5 감소
+}
+
+OceanicSealBuff: {
+	DisplayName: 대양의 봉인
+	Description: 회피 불가, 흡혈 불가, 초음속 비활성화, 탈출 불가
+}
+
+OiledBuff: {
+	DisplayName: 기름 범벅
+	Description: 불이 붙으면 더 큰 피해를 입는다
+}
+
+PungentGazeBuff: {
+	DisplayName: 신랄한 시선
+	Description: Mods.FargowiltasSouls.BuffDescription.PungentGazeBuff
+}
+
+PurgedBuff: {
+	DisplayName: 숙청됨
+	Description: 회피 효과가 작동하지 않는다
+}
+
+PurifiedBuff: {
+	DisplayName: 정화됨
+	Description: 깨끗해졌다
+}
+
+RefreshedBuff: {
+	DisplayName: 상쾌해짐
+	Description: 가동성, 비행 시간 증가
+}
+
+ReverseManaFlowBuff: {
+	DisplayName: 마나 흐름 역전
+	Description: 마법 무기가 일정 시간 동안 마나를 잠근다
+}
+
+RottingBuff: {
+	DisplayName: 부식
+	Description: 몸이 쇠약해지고 있다
+}
+
+RushJobBuff: {
+	DisplayName: 급한 일
+	Description: 아직 간호사에게 치료받을 수 없다
+	NurseChat: 저 끔찍한 것이 아직도 당신을 쫒고 있는데요? 먼저 죽으러 가세요!
+}
+
+SadismBuff: {
+	DisplayName: 이터니티
+	Description: 이터니티 모드의 힘이 당신과 함께 한다
+}
+
+ShadowflameBuff: {
+	DisplayName: 그림자불꽃
+	Description: 체력이 감소한다
+}
+
+SmiteBuff: {
+	DisplayName: 스마이트
+	Description: 체력 재생이 감소하고 받는 피해량이 20% 증가한다
+}
+
+SqueakyToyBuff: {
+	DisplayName: 꽥꽥이 장난감
+	Description: 공격이 꽥꽥거린다!
+}
+
+StunnedBuff: {
+	DisplayName: 기절함
+	Description: 현기증이 나서 움직일 수 없다
+}
+
+SwarmingBuff: {
+	DisplayName: 벌 떼
+	Description: 말벌들이 모든 방향에서 공격하고 있다!!
+}
+
+ThiefCDBuff: {
+	DisplayName: 절도 쿨타임
+	Description: 아직 아이템을 도난 당하지 않는다
+}
+
+UnluckyBuff: {
+	DisplayName: 불운
+	Description: 꽤나 운이 없는 것 같다
+}
+
+UnstableBuff: {
+	DisplayName: 불안정함
+	Description: 당신은 현실과 잘 맞지 않는다
+}
+
+BigBrainMinionBuff: {
+	DisplayName: 거대한 크툴루의 뇌
+	Description: 크툴루의 뇌가 당신을 위해 싸울 것이다
+}
+
+BrainMinionBuff: {
+	DisplayName: 크툴루의 뇌
+	Description: 작은 크툴루의 뇌가 당신을 위해 싸울 것이다
+}
+
+CrystalSkullBuff: {
+	DisplayName: 수정 두개골
+	Description: 수정 두개골이 당신을 보호할 것이다
+}
+
+EaterMinionBuff: {
+	DisplayName: 세상을 먹는 자
+	Description: 작은 세상을 먹는 자가 당신을 위해 싸울 것이다
+}
+
+LunarCultistBuff: {
+	DisplayName: 달의 광신도
+	Description: 달의 광신도가 당신을 보호할 것이다
+}
+
+MutantPowerBuff: {
+	DisplayName: 뮤턴트의 힘
+	Description: 뮤턴트의 힘이 당신과 함께 한다
+}
+
+PlanterasChildBuff: {
+	DisplayName: 플랜테라의 아이
+	Description: 플랜테라의 아이가 당신을 보호할 것이다
+}
+
+ProbesBuff: {
+	DisplayName: 프로브
+	Description: 프로브가 당신을 보호할 것이다
+}
+
+PungentEyeballBuff: {
+	DisplayName: 신랄한 눈알
+	Description: 신랄한 눈알이 당신을 보호할 것이다
+}
+
+RainbowSlimeBuff: {
+	DisplayName: 무지개 슬라임
+	Description: 무지개 슬라임이 당신을 보호할 것이다
+}
+
+SaucerMinionBuff: {
+	DisplayName: 작은 우주선
+	Description: 작은 우주선이 당신을 보호할 것이다
+}
+
+SkeletronArmsBuff: {
+	DisplayName: 스켈레트론의 팔
+	Description: 스켈레트론의 팔이 당신을 보호할 것이다
+}
+
+SouloftheMasochistBuff: {
+	DisplayName: 마스터의 영혼
+	Description: 이터니티 모드의 힘이 당신과 함께 한다
+}
+
+TrueEyesBuff: {
+	DisplayName: 진정한 크툴루의 눈
+	Description: 크툴루의 눈이 당신을 보호할 것이다
+}
+
+TwinsEXBuff: {
+	DisplayName: 트윈즈 EX
+	Description: 진짜 트윈즈가 당신을 위해 싸울 것이다
+}
+
+MutantRebirthBuff: {
+	DisplayName: 뮤턴트의 부활
+	Description: 데스레이 부활 재충전중
+}
+
+BabyLifelightBuff: {
+	DisplayName: 펫라이트
+	Description: 보라, 천사의 빛이다
+}
+
+BrokenShellBuff: {
+	DisplayName: 부숴진 껍질
+	Description: 아직 껍질 속에 들어갈 수 없다
+}
+
+CrimsonRegenBuff: {
+	DisplayName: 크림슨 회복
+	Description: 당신의 생명력은 증가하고 있다
+}
+
+FirstStrikeBuff: {
+	DisplayName: 첫 타격
+	Description: 다음 공격이 강화된다
+}
+
+FossilReviveCDBuff: {
+	DisplayName: 부활함
+	Description: 다시 부활할 수 없다
+}
+
+FrozenBuff: {
+	DisplayName: "{$BuffName.Frozen}"
+	Description: 움직일 수 없다
+}
+
+GoldenStasisBuff: {
+	DisplayName: 황금 스테이시스
+	Description: 모든 피해를 받지 않는다, 하지만 움직일 수 없다
+}
+
+GoldenStasisCDBuff: {
+	DisplayName: 황금 스테이시스 쿨타임
+	Description: 아직 금으로 변할 수 없다
+}
+
+HallowCooldownBuff: {
+	DisplayName: 신성한 검 쿨타임
+	Description: 검은 아직 투사체를 튕겨낼 수 없다
+}
+
+HuntressBleedBuff: {
+	DisplayName: 여사냥꾼 출혈
+	Description: Mods.FargowiltasSouls.BuffDescription.HuntressBleedBuff
+}
+
+HuntressCDBuff: {
+	DisplayName: 화살비 쿨타임
+	Description: 아직 화살비를 발동시킬 수 없다
+}
+
+LeadPoisonBuff: {
+	DisplayName: 납 중독
+	Description: Mods.FargowiltasSouls.BuffDescription.LeadPoisonBuff
+}
+
+MoltenAmplifyBuff: {
+	DisplayName: 몰튼 증폭
+	Description: Mods.FargowiltasSouls.BuffDescription.MoltenAmplifyBuff
+}
+
+OriPoisonBuff: {
+	DisplayName: 오리칼쿰 중독
+	Description: Mods.FargowiltasSouls.BuffDescription.OriPoisonBuff
+}
+
+ShellHideBuff: {
+	DisplayName: 껍질에 숨음
+	Description: 투사체가 차단 됨
+}
+
+SnowstormCDBuff: {
+	DisplayName: 눈보라 쿨타임
+	Description: 아직 얼릴 수 없다
+}
+
+SolarFlareBuff: {
+	DisplayName: 태양 플레어
+	Description: Mods.FargowiltasSouls.BuffDescription.SolarFlareBuff
+}
+
+SuperBleedBuff: {
+	DisplayName: 피 분출
+	Description: Mods.FargowiltasSouls.BuffDescription.SuperBleedBuff
+}
+
+CorruptingBuff: {
+	DisplayName: 시들음
+	Description: 당신은 시들고 있다
+}
+
+TimeFrozenBuff: {
+	DisplayName: 시간 정지
+	Description: 당신이 시간을 멈췄다
+}
+
+TimeStopCDBuff: {
+	DisplayName: 시간 정지 쿨타임
+	Description: 아직 시간을 멈출 수 없다
+}
+
+TitaniumCDBuff: {
+	DisplayName: 티타늄 보호막 쿨타임
+	Description: 티타늄 보호막 충전하는 중
+}
+
+VortexCDBuff: {
+	DisplayName: 소용돌이 쿨타임
+	Description: 아직 다른 소용돌이를 소환할 수 없다
+}
+
+SuperchargedBuff: {
+	DisplayName: 슈퍼차지
+	Description: 이동 속도 20% 증가, 공격 속도 10% 증가, 공격이 적을 감전시킨다
+}
+
+MoonBowBuff: {
+	DisplayName: 초승달 미소
+	Description: 활이 달의 마법으로 인해 강력해졌다
+}
+
+TribalCharmClickBuff: {
+	DisplayName: 부족의 부적
+	Description: 클릭하여 공격했을 때 즉시 피해가 증가한다
+}
+
+TwinsInstallBuff: {
+	DisplayName: 트윈즈 설치
+	Description: "{$BuffName.CursedInferno}, {$BuffName.Ichor}의 효과"
+}
+
+WretchedHexBuff: {
+	DisplayName: 끔찍한 주술
+	Description: 그림자불꽃 촉수와 피해량이 크게 증가하지만, 속도와 방어력이 크게 감소한다
+}
+
+CorruptedBuff: {
+	DisplayName: 시듦
+	Description: 당신은 시들었다
+}
+
+CorruptedBuffForce: {
+	DisplayName: 시듦 (포스)
+	Description: 당신은 시들었다
+}
+
+JungleMimicSummonBuff: {
+	DisplayName: 정글 미믹
+	Description: 정글 미믹이 당신을 위해 싸울 것이다
+}
+
+GladiatorBuff: {
+	DisplayName: 검투사의 힘
+	Description: 공격력과 피해 경감 증가, 넉백에 면역, 떨어지는 창 버프
+}
+
+GladiatorSpiritBuff: {
+	DisplayName: 검투사의 힘
+	Description: 피해 경감 15% 증가, 공격력 30% 증가, 넉백에 면역, 연속 타격 피해량 버프
+}
+
+ROBBuff: {
+	DisplayName: R.O.B
+	DescPatreon: 말다툼 이후 한 번도 떠나지 않은 친구
+	DescNonPatreon: 그가 드디어 최고의 티어가 되었다!
+	Description: Mods.FargowiltasSouls.Buffs.ROBBuff.Description
+}
+
+RainCDBuff: {
+	DisplayName: 비 우산 쿨타임
+	Description: 아직 우산을 펼칠 수 없다
+}
+
+SublimationBuff: {
+	Description: Mods.FargowiltasSouls.Buffs.SublimationBuff.Description
+	DisplayName: 승화 버프
+}
+
+CoffinTossBuff: {
+	DisplayName: Coffin Toss Buff
+	Description: ""
+}
+
+HellFireMarkedBuff: {
+	DisplayName: 지옥 불 표식
+	Description: Mods.FargowiltasSouls.Buffs.HellFireMarked.Description
+}
+
+MagicalCurseBuff: {
+	DisplayName: 마법의 저주 버프
+	Description: Mods.FargowiltasSouls.Buffs.MagicalCurseBuff.Description
+}
+
+MoonFangBuff: {
+	DisplayName: 달의 송곳니
+	Description: 체력을 재생할 수 없다
+}
+
+WitheredForceBuff: {
+	DisplayName: 시듦 포스 버프
+	Description: Mods.FargowiltasSouls.Buffs.WitheredForceBuff.Description
+}
+
+TimberBleedBuff: {
+	DisplayName: 재목 출혈 버프
+	Description: Mods.FargowiltasSouls.Buffs.TimberBleedBuff.Description
+}
+
+EarthPoison: {
+	DisplayName: 대지의 독
+	Description: Mods.FargowiltasSouls.Buffs.EarthPoison.Description
+}
+
+WitheredBuff: {
+	DisplayName: 시듦 버프
+	Description: Mods.FargowiltasSouls.Buffs.WitheredBuff.Description
+}
+
+WitheredWizardBuff: {
+	DisplayName: 시듦 마법사 버프
+	Description: Mods.FargowiltasSouls.Buffs.WitheredWizardBuff.Description
+}
+
+MushroomPowerBuff: {
+	DisplayName: 버섯의 힘
+	Description: 공격력과 치명타 확률 증가
+}
+
+SolarBuff: {
+	DisplayName: 태양 버프
+	Description: 피해 경감 증가
+}
+
+VortexBuff: {
+	DisplayName: 소용돌이 버프
+	Description: 치명타 확률 증가
+}
+
+NebulaBuff: {
+	DisplayName: 성운 버프
+	Description: 체력 재생 증가
+}
+
+StardustBuff: {
+	DisplayName: 소성단 버프
+	Description: 공격력 증가
+}
+
+AmbrosiaBuff: {
+	DisplayName: 암브로시아 버프
+	Description: 공격력 30% 증가, 근접 공격 속도 30% 증가, 피해 경감 20% 증가, 체력 재생 5 증가, 소환 피해가 치명타를 가할 수 있음
+}
+
+MutantDesperationBuff: {
+	DisplayName: 환영의 분노
+	Description: 그의 마지막 스탠드. 2배의 피해를 입는다!
+}
+
+TouhouHoardBuff: {
+	DisplayName: 신비한 무리
+	Description: 신화 속 존재들이 당신을 위해 싸울 것이다
+}
+
+GrabbedHarmlessBuff: {
+	DisplayName: 잡힘
+	Description: 이동 키를 연타하여 탈출하라!
+}

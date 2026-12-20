@@ -1,0 +1,88 @@
+SoulTogglerButton: 효과 설정 열기
+Standard: 표준 모드
+Eternity: 이터니티 모드
+Masochist: 마조히스트 모드
+EternityEnabled: 이터니티 모드 활성화됨
+MasochistEnabled: 마조히스트 모드 활성화됨
+EternityDisabled: 이터니티 모드 비활성화됨
+LeftClickEnable: 좌클릭으로 활성화
+RightClickSelectDifficulty: 우클릭으로 난이도 선택
+HoldShift: 쉬프트를 눌러 설명 읽기
+Close: 닫기
+OpenKeybinds: 키설정 열기
+
+TitleLinks: {
+	Patreon: 패트리온
+	Github: 깃허브
+}
+
+ExpandedStandard:
+	'''
+	이터니티 또는 마조히스트 모드를 비활성화한다.
+	세계 난이도 (전문가, 마스터)는 변경되지 않는다.
+	'''
+ExpandedEternity:
+	'''
+	[c/00FFFF:테라리아 베테랑을 위한 전문가 이상의 새로운 모드. 의도된 파르고의 경험.]
+	전문가 모드 세계에서 사용해야 한다
+	마스터 모드 이상 세계에서는 마조히스트 모드를 활성화한다
+	'''
+ExpandedMasochist:
+	'''
+	[c/33ffbe:매우 강렬한 추가 도전 모드. 이터니티 모드를 먼저 플레이하는 것을 적극 권장한다!]
+	마스터 모드 이상 세계에서 사용해야 한다
+	전문가 세계에서는 이터니티를 활성화한다
+	'''
+EternityOption:
+	'''
+	[c/00FFFF:테라리아 베테랑을 위한 전문가 이상의 새로운 모드. 의도된 파르고의 경험.]
+	세계가 전문가 모드로 설정된다
+	'''
+MasochistOption:
+	'''
+	[c/33ffbe:매우 강렬한 추가 도전 모드. 이터니티 모드를 먼저 플레이하는 것을 적극 권장한다!]
+	세계가 마스터 모드로 설정된다
+	'''
+ExpandedFeatures:
+	'''
+	다음 이터니티 기능들 포함:
+
+	-보스와 적들을 더 강력하게 리워크
+	-마스터 모드 아이템 드랍
+	-새로운 이터니티 전용 아이템 드랍
+	-데비언트가 스타터팩과 진행도에 따라 조언을 제공
+	-기본 능력치가 향상되고 플레이어 DR이 75%으로 제한
+	-공격을 하지 않으면 디버프가 더 빠르게 사라지고, 마조히스트 모드가 아니면 디버프로 인한 피해로 죽지 않음
+	-특정 아이템의 기능과 능력 변경
+	'''
+MasochistMultiplayer: -마조히스트 멀티플레이에서는 각 플레이어마다 보스전에서 1번만 리스폰할 수 있다
+SavedToSlot: 프리셋 {0}번에 설정을 저장했습니다!
+NoTogglesFound: 프리셋 {0}번을 찾지 못했습니다.
+TurnAllTogglesOff: 모든 효과 끄기
+TurnAllTogglesOn: 모든 효과 켜기
+SomeEffectsPreset: 일부 이펙트 설정
+MinimalEffectsPreset: 최소 이펙트 설정
+CustomPreset: 프리셋 {0}번 (우클릭으로 저장)
+// Reload button is currently removed
+ReloadToggles: 설정 리로드 (우클릭으로 리셋)
+NoToggles: 설정 가능한 효과가 없습니다!
+DisplayAll: 모든 효과 보기
+DisplayEquipped: 착용한 효과만 보기
+SearchText: 검색...
+MainMenu: Fargo's
+DisabledUnequipped: 비활성화 됨: 착용하지 않음
+ActiveSkills: 발동 스킬
+AvailableSkills: 사용 가능한 스킬
+SelectDifficulty: 난이도 선택
+NoRespawn: 리스폰 방지: {0} 멀티플레이에서는 보스전에서 1번만 리스폰할 수 있습니다!
+NoDLC:
+	'''
+	WARNING: You are playing Fargo's Souls Mod with the Calamity Mod without the compatibility mod!
+	We highly recommend you to install the "Calamity - Fargo's Souls DLC" mod for compatibility between these mods before proceeding!
+	The DLC mod also adds new content and optional Eternity reworks for Calamity bosses!
+	'''
+NoMusic:
+	'''
+	WARNING: Fargo's Music Mod not found!
+	Please install Fargo's Music Mod for the full experience!
+	'''
